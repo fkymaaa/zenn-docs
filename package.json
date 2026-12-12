@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/fkymaaa/zenn-docs#readme",
   "dependencies": {
-    "zenn-cli": "^0.5.19"
+    "zenn-cli": "^0.5.4"
   }
 }
